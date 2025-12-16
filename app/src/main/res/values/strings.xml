@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thikal Mobile</string>
+
+    <!-- Splash -->
+    <string name="app_logo">App Logo</string>
+
+    <!-- Get Started -->
+    <string name="get_started_title">Your Mobile Journey Starts Here</string>
+    <string name="get_started_btn">Get Started</string>
+
+    <!-- Login / Register -->
+    <string name="create_account">Create Account</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <!-- Home -->
+    <string name="home_title">Thikal Mobile</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="order_now">Order Now</string>
+
+    <!-- Order -->
+    <string name="order_confirmed">Your order is confirmed</string>
+    <string name="track_order">Track Order</string>
+    <string name="back">Back</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="personal_info">Personal Info</string>
+    <string name="order_history">Order History</string>
+    <string name="logout">Log out</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
